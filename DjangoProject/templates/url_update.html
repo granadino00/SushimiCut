@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Página de Inicio{% endblock %}
+
+{% block content %}
+    <div class="card card-dash bg-base-100 w-1/2 mx-auto shadow-sm">
+        <div class="card-body">
+            <h1 class="card-title"> Welcome </h1>
+            <p class="mb-5"> Update the url's </p>
+            <form method="post" action="">
+                {% csrf_token %}
+                {{ form }}
+                <button class="btn btn-primary mt-5" type="submit">Create</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}
+
+{% block extra_js %}
+  <script>
+  </script>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load daisyui_filters %}
+{% block title %}Login{% endblock %}
+
+{% block content %}
+    <div class="card card-dash bg-base-100 w-1/2 mx-auto shadow-sm">
+        <div class="card-body">
+            <h1 class="text-xl">Signup</h1>
+            <form method="post">
+                {% csrf_token %}
+                {{ form|crispy }}
+                <button class="btn btn-outline btn-success" type="submit">Signup</button>
+            </form>
+        </div>
+    </div>
+{% endblock %}
+
+{% block extra_js %}
+  <script>
+  </script>
+{% endblock %}

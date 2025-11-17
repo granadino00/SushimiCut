@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Página de Inicio{% endblock %}
+
+{% block content %}
+    <div class="card card-dash bg-base-100 w-1/2 mx-auto shadow-sm">
+        <div class="card-body">
+            <h1>Congratulation!</h1>
+            <p>The short url has been created!</p>
+            <h4>
+                <a class="link" href="{{url|safe}}">{{url|safe}}</a>
+            </h4>
+        </div>
+    </div>
+{% endblock %}
+
+{% block extra_js %}
+  <script>
+    console.log('JS específico de esta página');
+  </script>
+{% endblock %}
